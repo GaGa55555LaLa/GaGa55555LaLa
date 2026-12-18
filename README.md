@@ -33,7 +33,7 @@ I work on **high-performance computing** and **LLM inference optimization**, wit
 
 | Project | What it is |
 | --- | --- |
-| [桌遊小站 Tabletop](https://tabletop.gaga5lala.dev) | Browser board games with online rooms, including 四境決鬥, a drafting card battler with a 3D board and a computer opponent. |
+| [翻桌 Tableflip](https://tableflip.gaga5lala.dev) | Browser board games with online rooms, including 四境決鬥, a drafting card battler with a 3D board and a computer opponent. |
 | [宿主 The Parasitifer](https://parasitifer.gaga5lala.dev) | A 2D side-scrolling action-puzzle game built with plain Canvas 2D and Web Audio. |
 | [SkillHub](https://skills.gaga5lala.dev) | A platform for sharing coding-agent skills from GitHub repos, with an MCP server. |
 | [agent-master](https://github.com/GaGa55555LaLa/agent-master) | A toolbox for working with coding agents: usage statusline, session recap and ignore skills. |
