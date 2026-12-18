@@ -38,10 +38,4 @@ I work on **high-performance computing** and **LLM inference optimization**, wit
 | [SkillHub](https://skills.gaga5lala.dev) | A platform for sharing coding-agent skills from GitHub repos, with an MCP server. |
 | [agent-master](https://github.com/GaGa55555LaLa/agent-master) | A toolbox for working with coding agents: usage statusline, session recap and ignore skills. |
 
-### Course materials
-
-- [os-xv6-lab-student](https://github.com/GaGa55555LaLa/os-xv6-lab-student): xv6 scheduling lab (NTHU Operating Systems)
-- [os-xv6-lab2-student](https://github.com/GaGa55555LaLa/os-xv6-lab2-student): xv6 lab 2 (NTHU Operating Systems)
-- [BeforeUPrompt](https://github.com/GaGa55555LaLa/BeforeUPrompt): Python exercises for writing programs from a blank file before reaching for AI
-
 **Languages and tools:** C, C++, Python, TypeScript, Verilog, Linux, Cloudflare Workers
